@@ -1,12 +1,12 @@
 The basic architecture for the app store 
 
-## User
+### User
 * ID 
 * username
 * password
 * email 
 
-## Tasks
+### Tasks
 * ID
 * label
 * author
@@ -14,10 +14,16 @@ The basic architecture for the app store
 * status
 * severity
 * miletone
+* project
 * created
 
-## Milestones
+### Milestones
 * ID
 * label
 * start date
 * end date
+
+### Projects
+* ID
+* label
+
